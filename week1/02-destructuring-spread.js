@@ -51,3 +51,19 @@ console.log("safeCopy.tags:", safeCopy.tags);
 // 1. Từ products[4], lấy ra title và price bằng destructuring
 // 2. Tạo bản sao của products[2] với available = true, không sửa bản gốc
 // 3. Tạo mảng mới bỏ đi phần tử đầu tiên của products (gợi ý: rest)
+
+
+// const { title: title4, price: price4 } = products[4];
+// console.log("title4:", title4, "| price4:", price4);
+
+// const updatedProduct2 = { ...products[2], available: true };
+// console.log("gốc:", products[2].available, "| bản mới:", updatedProduct2.available);
+
+// const [, ...restProducts] = products;
+
+// const [ cheapest, ...remaining ] = products;
+// console.log("cheapest:", cheapest.title);
+
+
+const [ cheapest, ...remaining ] = products;
+const moreProduct = [ newProduct, ...products ];

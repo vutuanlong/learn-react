@@ -81,20 +81,26 @@ Mỗi ngày 1–2 giờ. Tick `[x]` vào mục đã xong.
 - [ ] shadcn/ui
 - [ ] **Bài tập:** viết test cho `Cart` và `ProductCard`
 
-## Giai đoạn 4: Full-stack với Hydrogen
+## Giai đoạn 4: Full-stack với Next.js
 
-### Tuần 14: React Router v7 framework mode
-- [ ] `loader`, `action`, SSR, xử lý lỗi theo route
-- [ ] **Bài tập:** dựng lại mini store dùng loader/action
+### Tuần 14: App Router và Server Components
+- [ ] Tạo project bằng `npx create-next-app@latest` (TypeScript, Tailwind, App Router)
+- [ ] Routing theo thư mục: `page.tsx`, `layout.tsx`, dynamic route `[slug]`, route group
+- [ ] Server Component và Client Component: khi nào cần `"use client"`, truyền props qua ranh giới
+- [ ] `loading.tsx`, `error.tsx`, `not-found.tsx`, Suspense và streaming
+- [ ] **Bài tập:** dựng lại mini store (home, collection, product, cart) bằng App Router, fetch dữ liệu trực tiếp trong Server Component
 
-### Tuần 15: Hydrogen và Storefront API
-- [ ] Tạo project bằng `npm create @shopify/hydrogen@latest`
-- [ ] Storefront API, viết GraphQL query cho product và collection
-- [ ] **Bài tập:** trang collection và product lấy dữ liệu thật từ dev store
+### Tuần 15: Dữ liệu, Server Actions và caching
+- [ ] Kết nối database: Postgres (Neon/Supabase) + Prisma hoặc Drizzle
+- [ ] Server Actions: form gọi action, `revalidatePath`, kết hợp `useActionState` và `useOptimistic`
+- [ ] Caching và rendering: static, dynamic, `revalidate`, `generateStaticParams`
+- [ ] Route Handler (`app/api/.../route.ts`) và middleware
+- [ ] **Bài tập:** lưu sản phẩm và giỏ hàng vào database, thêm/sửa/xoá qua Server Actions, trang product build tĩnh
 
-### Tuần 16: Hoàn thiện và deploy
-- [ ] Cart Hydrogen, SEO (meta, sitemap)
-- [ ] Deploy lên Oxygen hoặc Vercel
+### Tuần 16: Auth, SEO và deploy
+- [ ] Đăng nhập bằng Auth.js (hoặc Clerk), bảo vệ route bằng middleware
+- [ ] SEO: `metadata`, `generateMetadata`, `sitemap.ts`, `robots.ts`, `next/image`, `next/font`
+- [ ] Deploy lên Vercel, cấu hình biến môi trường
 - [ ] **Bài tập:** viết README, có link demo để đưa vào portfolio
 
 ---
@@ -103,6 +109,7 @@ Mỗi ngày 1–2 giờ. Tick `[x]` vào mục đã xong.
 - https://react.dev/learn
 - https://javascript.info
 - https://fullstackopen.com
-- https://shopify.dev/docs/storefronts/headless/hydrogen
+- https://nextjs.org/learn
+- https://nextjs.org/docs/app
 
 **Nguyên tắc:** 30% học, 70% tự code. Mỗi giai đoạn đẩy ít nhất một project lên GitHub.
