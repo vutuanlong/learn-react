@@ -1,0 +1,22 @@
+* { box-sizing: border-box; }
+body { font-family: system-ui, sans-serif; margin: 0; padding: 24px; color: #1f2328; background: #f6f7f9; }
+header { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between; margin-bottom: 16px; }
+h1 { margin: 0; font-size: 24px; }
+form { display: flex; gap: 8px; }
+input { width: 340px; max-width: 60vw; }
+input, select, button { font: inherit; padding: 6px 10px; border: 1px solid #c9ced6; border-radius: 6px; background: #fff; }
+button { cursor: pointer; background: #1f2328; color: #fff; border-color: #1f2328; }
+.toolbar { display: flex; gap: 16px; align-items: center; margin-bottom: 16px; }
+.status { min-height: 1.4em; }
+.status.error { color: #b42318; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 16px; }
+.card { background: #fff; border-radius: 10px; overflow: hidden; border: 1px solid #e4e7ec; }
+.card img, .card .no-image { width: 100%; aspect-ratio: 1; object-fit: cover; display: block; background: #eef0f3; }
+.card .no-image { display: grid; place-items: center; color: #8a919c; font-size: 14px; }
+.card .body { padding: 12px; }
+.card h3 { margin: 0 0 4px; font-size: 16px; }
+.card .vendor { color: #6b7280; font-size: 13px; margin: 0 0 8px; }
+.card .price { font-weight: 600; }
+.card .compare { color: #8a919c; text-decoration: line-through; margin-left: 6px; font-weight: 400; }
+.card .badge { display: inline-block; margin-top: 8px; font-size: 12px; padding: 2px 8px; border-radius: 99px; background: #fde7e7; color: #b42318; }
+.card.sold-out { opacity: 0.6; }

@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Tuần 2 – Danh sách sản phẩm</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Sản phẩm</h1>
+      <form id="source-form">
+        <input id="source-url" value="./products.json" aria-label="URL products.json" />
+        <button type="submit">Tải</button>
+      </form>
+    </header>
+
+    <section class="toolbar">
+      <label>
+        Vendor
+        <select id="vendor-select">
+          <option value="all">Tất cả</option>
+        </select>
+      </label>
+      <span id="count"></span>
+    </section>
+
+    <p id="status" class="status"></p>
+    <div id="grid" class="grid"></div>
+
+    <!-- type="module" thì mới dùng được import/export trong trình duyệt -->
+    <script type="module" src="main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "name": "week2",
+  "type": "module",
+  "scripts": {
+    "vd1": "node 01-import-export.js",
+    "vd2": "node 02-async-await.js",
+    "vd3": "node 03-immutability.js",
+    "test": "node kiem-tra.js",
+    "app": "node server.js"
+  }
+}

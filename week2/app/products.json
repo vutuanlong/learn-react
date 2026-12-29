@@ -1,0 +1,272 @@
+{
+  "products": [
+    {
+      "id": 1001,
+      "title": "Áo thun basic",
+      "handle": "ao-thun-basic",
+      "body_html": "<p>Áo thun basic chính hãng Smind.</p>",
+      "published_at": "2026-11-01T09:00:00+07:00",
+      "vendor": "Smind",
+      "product_type": "Áo",
+      "tags": [
+        "ao",
+        "sale"
+      ],
+      "variants": [
+        {
+          "id": 10010,
+          "title": "S",
+          "price": "199000.00",
+          "compare_at_price": "249000.00",
+          "available": true,
+          "sku": "SKU-1001-0"
+        },
+        {
+          "id": 10011,
+          "title": "M",
+          "price": "199000.00",
+          "compare_at_price": "249000.00",
+          "available": false,
+          "sku": "SKU-1001-1"
+        }
+      ],
+      "images": [
+        {
+          "id": 100100,
+          "src": "https://placehold.co/400x400?text=%C3%81o%20thun%20basic",
+          "width": 400,
+          "height": 400
+        }
+      ]
+    },
+    {
+      "id": 1002,
+      "title": "Quần jean slim",
+      "handle": "quan-jean-slim",
+      "body_html": "<p>Quần jean slim chính hãng Levis.</p>",
+      "published_at": "2026-11-01T09:00:00+07:00",
+      "vendor": "Levis",
+      "product_type": "Quần",
+      "tags": [
+        "quan"
+      ],
+      "variants": [
+        {
+          "id": 10020,
+          "title": "30",
+          "price": "899000.00",
+          "compare_at_price": null,
+          "available": true,
+          "sku": "SKU-1002-0"
+        },
+        {
+          "id": 10021,
+          "title": "32",
+          "price": "899000.00",
+          "compare_at_price": null,
+          "available": true,
+          "sku": "SKU-1002-1"
+        }
+      ],
+      "images": [
+        {
+          "id": 100200,
+          "src": "https://placehold.co/400x400?text=Qu%E1%BA%A7n%20jean%20slim",
+          "width": 400,
+          "height": 400
+        }
+      ]
+    },
+    {
+      "id": 1003,
+      "title": "Áo khoác gió",
+      "handle": "ao-khoac-gio",
+      "body_html": "<p>Áo khoác gió chính hãng Smind.</p>",
+      "published_at": "2026-11-01T09:00:00+07:00",
+      "vendor": "Smind",
+      "product_type": "Áo",
+      "tags": [
+        "ao"
+      ],
+      "variants": [
+        {
+          "id": 10030,
+          "title": "M",
+          "price": "459000.00",
+          "compare_at_price": null,
+          "available": false,
+          "sku": "SKU-1003-0"
+        },
+        {
+          "id": 10031,
+          "title": "L",
+          "price": "459000.00",
+          "compare_at_price": null,
+          "available": false,
+          "sku": "SKU-1003-1"
+        }
+      ],
+      "images": [
+        {
+          "id": 100300,
+          "src": "https://placehold.co/400x400?text=%C3%81o%20kho%C3%A1c%20gi%C3%B3",
+          "width": 400,
+          "height": 400
+        }
+      ]
+    },
+    {
+      "id": 1004,
+      "title": "Mũ lưỡi trai",
+      "handle": "mu-luoi-trai",
+      "body_html": "<p>Mũ lưỡi trai chính hãng Nike.</p>",
+      "published_at": "2026-11-01T09:00:00+07:00",
+      "vendor": "Nike",
+      "product_type": "Phụ kiện",
+      "tags": [
+        "phu-kien",
+        "sale"
+      ],
+      "variants": [
+        {
+          "id": 10040,
+          "title": "Default Title",
+          "price": "250000.00",
+          "compare_at_price": "320000.00",
+          "available": true,
+          "sku": "SKU-1004-0"
+        }
+      ],
+      "images": [
+        {
+          "id": 100400,
+          "src": "https://placehold.co/400x400?text=M%C5%A9%20l%C6%B0%E1%BB%A1i%20trai",
+          "width": 400,
+          "height": 400
+        }
+      ]
+    },
+    {
+      "id": 1005,
+      "title": "Giày chạy bộ",
+      "handle": "giay-chay-bo",
+      "body_html": "<p>Giày chạy bộ chính hãng Nike.</p>",
+      "published_at": "2026-11-01T09:00:00+07:00",
+      "vendor": "Nike",
+      "product_type": "Giày",
+      "tags": [
+        "giay"
+      ],
+      "variants": [
+        {
+          "id": 10050,
+          "title": "40",
+          "price": "1890000.00",
+          "compare_at_price": null,
+          "available": true,
+          "sku": "SKU-1005-0"
+        },
+        {
+          "id": 10051,
+          "title": "41",
+          "price": "1890000.00",
+          "compare_at_price": null,
+          "available": false,
+          "sku": "SKU-1005-1"
+        }
+      ],
+      "images": [
+        {
+          "id": 100500,
+          "src": "https://placehold.co/400x400?text=Gi%C3%A0y%20ch%E1%BA%A1y%20b%E1%BB%99",
+          "width": 400,
+          "height": 400
+        }
+      ]
+    },
+    {
+      "id": 1006,
+      "title": "Áo polo",
+      "handle": "ao-polo",
+      "body_html": "<p>Áo polo chính hãng Levis.</p>",
+      "published_at": "2026-11-01T09:00:00+07:00",
+      "vendor": "Levis",
+      "product_type": "Áo",
+      "tags": [
+        "ao"
+      ],
+      "variants": [
+        {
+          "id": 10060,
+          "title": "M",
+          "price": "549000.00",
+          "compare_at_price": null,
+          "available": true,
+          "sku": "SKU-1006-0"
+        }
+      ],
+      "images": []
+    },
+    {
+      "id": 1007,
+      "title": "Tất cổ ngắn",
+      "handle": "tat-co-ngan",
+      "body_html": "<p>Tất cổ ngắn chính hãng Smind.</p>",
+      "published_at": "2026-11-01T09:00:00+07:00",
+      "vendor": "Smind",
+      "product_type": "Phụ kiện",
+      "tags": [
+        "phu-kien"
+      ],
+      "variants": [
+        {
+          "id": 10070,
+          "title": "Default Title",
+          "price": "49000.00",
+          "compare_at_price": null,
+          "available": true,
+          "sku": "SKU-1007-0"
+        }
+      ],
+      "images": [
+        {
+          "id": 100700,
+          "src": "https://placehold.co/400x400?text=T%E1%BA%A5t%20c%E1%BB%95%20ng%E1%BA%AFn",
+          "width": 400,
+          "height": 400
+        }
+      ]
+    },
+    {
+      "id": 1008,
+      "title": "Dép quai ngang",
+      "handle": "dep-quai-ngang",
+      "body_html": "<p>Dép quai ngang chính hãng Adidas.</p>",
+      "published_at": "2026-11-01T09:00:00+07:00",
+      "vendor": "Adidas",
+      "product_type": "Giày",
+      "tags": [
+        "giay",
+        "sale"
+      ],
+      "variants": [
+        {
+          "id": 10080,
+          "title": "41",
+          "price": "690000.00",
+          "compare_at_price": null,
+          "available": false,
+          "sku": "SKU-1008-0"
+        }
+      ],
+      "images": [
+        {
+          "id": 100800,
+          "src": "https://placehold.co/400x400?text=D%C3%A9p%20quai%20ngang",
+          "width": 400,
+          "height": 400
+        }
+      ]
+    }
+  ]
+}
