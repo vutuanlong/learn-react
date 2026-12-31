@@ -1,0 +1,22 @@
+/* Viết sẵn, không cần sửa. Tên class khớp với đề bài. */
+* { box-sizing: border-box; }
+body { font-family: system-ui, sans-serif; margin: 0; padding: 24px; color: #1f2328; background: #f6f7f9; }
+main { max-width: 1100px; margin: 0 auto; }
+h1 { margin: 0 0 24px; font-size: 26px; }
+.section { margin-bottom: 40px; }
+.section h2 { margin: 0 0 12px; font-size: 20px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 16px; list-style: none; margin: 0; padding: 0; }
+.card { height: 100%; background: #fff; border-radius: 10px; overflow: hidden; border: 1px solid #e4e7ec; }
+.card img, .no-image { width: 100%; aspect-ratio: 1; object-fit: cover; display: block; background: #eef0f3; }
+.no-image { display: grid; place-items: center; color: #626a76; font-size: 14px; }
+.card .body { padding: 12px; }
+.card h3 { margin: 0 0 4px; font-size: 16px; }
+.card .vendor { color: #6b7280; font-size: 13px; margin: 0 0 8px; }
+.price { font-weight: 600; margin: 0 0 8px; }
+.price .compare { color: #6b7280; margin-left: 6px; font-weight: 400; }
+.card.sold-out img, .card.sold-out .no-image { opacity: 0.5; }
+.badge { display: inline-block; font-size: 12px; padding: 2px 8px; border-radius: 99px; }
+.badge-neutral { background: #e9ecf1; color: #1f2328; }
+.badge-danger { background: #fde7e7; color: #b42318; }
+.empty { color: #6b7280; }
+.box { background: #fff; border: 1px solid #e4e7ec; border-radius: 10px; padding: 16px; margin-bottom: 12px; }
