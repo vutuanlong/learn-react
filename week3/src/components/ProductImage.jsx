@@ -4,7 +4,11 @@
 // <ProductImage src={null} alt="Áo polo" />       → <div class="no-image">Chưa có ảnh</div>
 // Gợi ý: toán tử ba ngôi, hoặc if rồi return sớm. Nhớ thẻ <img /> phải tự đóng.
 // ---------------------------------------------------------------
-export default function ProductImage({ src, alt }) {
+export default function ProductImage({ image, alt }) {
   // TODO
-  return null;
+  return (
+	<>
+	  {image ? <img src={image} alt={alt} /> : <div className="no-image">Chưa có ảnh</div>}
+	</>
+  );
 }

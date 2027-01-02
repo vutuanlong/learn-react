@@ -5,5 +5,12 @@
 // ---------------------------------------------------------------
 export default function Section({ title, children }) {
   // TODO
-  return null;
+  return (
+	<>
+		<section className="section">
+			<h2>{title}</h2>
+			{children}
+		</section>
+	</>
+  );
 }

@@ -18,5 +18,18 @@ import ProductImage from "./ProductImage.jsx";
 
 export default function ProductCard({ product }) {
   // TODO (gợi ý: destructuring product trước cho gọn)
-  return null;
+  const { title, vendor, price, compareAtPrice, available, image } = product;
+  return (
+	<>
+	  <article className={`card ${!available ? "sold-out" : ""}`}>
+		<ProductImage image={image} alt={title} />
+		<div className="body">
+		  <h3>{title}</h3>
+		  <p className="vendor">{vendor}</p>
+		  <Price price={price} compareAtPrice={compareAtPrice} />
+		  { available ? <Badge tone="neutral">Còn hàng</Badge> : <Badge tone="danger">Hết hàng</Badge>}
+		</div>
+	  </article>
+	</>
+  );
 }

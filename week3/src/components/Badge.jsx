@@ -7,6 +7,11 @@
 // Gợi ý: className nhận chuỗi JS → className={`...`}
 // ---------------------------------------------------------------
 export default function Badge({ tone, children }) {
-  // TODO
-  return null;
+ return (
+	<>
+		<span className={`badge badge-${tone || "neutral"}`}>
+			{children}
+		</span>
+	</>
+ );
 }

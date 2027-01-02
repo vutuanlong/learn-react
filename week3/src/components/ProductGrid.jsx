@@ -10,5 +10,28 @@ import ProductCard from "./ProductCard.jsx";
 
 export default function ProductGrid({ products }) {
   // TODO
-  return null;
+  return (
+	<>
+		<ul className="grid">
+          {products.map((product) => (
+            <li key={product.id}>
+				<ProductCard product={product} />
+			</li>
+          ))}
+        </ul>
+
+	  {/* {products.length === 0 ? (
+		<p className="empty">Không có sản phẩm nào</p>
+	  ) : (
+		<ul className="grid">
+		  {products.map((product) => (
+			<li key={product.id}>
+			  <ProductCard product={product} />
+			</li>
+		  ))}
+		</ul>
+	  )} */}
+	</>
+  );
+
 }

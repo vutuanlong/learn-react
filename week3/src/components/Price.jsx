@@ -10,6 +10,14 @@
 import { formatPrice } from "../utils/format.js";
 
 export default function Price({ price, compareAtPrice }) {
-  // TODO
-  return null;
+  return (
+	<>
+	  <p className="price">
+		{formatPrice(price)}
+		{compareAtPrice && compareAtPrice > price && (
+		  <s className="compare">{formatPrice(compareAtPrice)}</s>
+		)}
+	  </p>
+	</>
+  );
 }

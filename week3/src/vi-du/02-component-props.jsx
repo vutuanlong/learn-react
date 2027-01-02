@@ -17,6 +17,10 @@ function PriceTag({ title, price, currency = "đ" }) {
   return <p>{title}: {price}{currency}</p>;
 }
 
+function GrettingName ({ name = "bạn" }) {
+	return <p>Xin chào, {name}</p>
+}
+
 // ---------- 3. Props là chỉ đọc ----------
 // SAI: price = price * 0.9;  (sửa props)
 // ĐÚNG: tính ra biến mới.
@@ -46,6 +50,8 @@ export default function PropsDemo() {
         <PriceTag title="Mũ" price={10} currency="$" />
         <SalePrice price={1000} percent={20} />
         <Vendor product={product} />
+		<GrettingName name="Long" />
+		<GrettingName />
       </div>
     </>
   );
